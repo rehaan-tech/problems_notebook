@@ -8,6 +8,7 @@ int main() {
       cout<<"NO";
       return 0;
     }
+    cout<<"YES\n";
     int start =1;//default start 
     vector<int> a,b;
     if(n%4==3){
